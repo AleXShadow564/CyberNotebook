@@ -9,7 +9,8 @@ A personal archive of cybersecurity notes, hands-on experiments, Hack The Box la
 | Area | Description |
 |---|---|
 | `Hack The Box/` | Machine and challenge notes, commands, findings, and proof-of-concept material from HTB labs |
-| `Parrot OS/` | Linux configuration, drivers, and troubleshooting notes |
+| `Linux-maintenance/Kali/` | Kali Linux setup scripts and practical fixes, including NVIDIA driver and CUDA installation |
+| `Linux-maintenance/Parrot OS/` | Parrot OS setup and troubleshooting notes, including NVIDIA/CUDA/Hashcat and HP audio fixes |
 | `docs/` | Documentation guidance and reusable write-up templates |
 | `utils/` | Small, reusable Python modules shared across scripts and experiments ([details](utils/README.md)) |
 
@@ -18,7 +19,7 @@ A personal archive of cybersecurity notes, hands-on experiments, Hack The Box la
 - **HTB lab notes:** reconnaissance, enumeration, vulnerability analysis, exploitation, and post-exploitation observations in authorized environments.
 - **Proofs of concept:** scripts, commands, and technical details kept alongside the notes when they help explain or reproduce a lab exercise.
 - **Python scripts and automation:** small utilities created while learning and experimenting.
-- **Linux administration:** setup and troubleshooting notes for Parrot OS and related tooling.
+- **Linux maintenance:** practical distro-specific setup scripts and focused troubleshooting procedures for Kali Linux and Parrot OS, rather than general-purpose Linux documentation.
 
 The notes are primarily written in Italian and may vary in structure and level of detail. They reflect a learning process and are kept as a useful personal reference; not every entry is intended to be a standalone guide.
 
