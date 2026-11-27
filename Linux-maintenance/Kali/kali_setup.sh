@@ -32,6 +32,7 @@ PACKAGES=(
   bloodhound
   seclists
   bloodyad
+  pspy
   libreoffice
   libreoffice-l10n-it
   vlc
