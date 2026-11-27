@@ -33,6 +33,7 @@ PACKAGES=(
   seclists
   bloodyad
   pspy
+  chisel
   libreoffice
   libreoffice-l10n-it
   vlc
