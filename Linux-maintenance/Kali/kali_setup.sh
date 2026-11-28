@@ -34,6 +34,7 @@ PACKAGES=(
   bloodyad
   pspy
   chisel
+  chisel-common-binaries
   libreoffice
   libreoffice-l10n-it
   vlc
