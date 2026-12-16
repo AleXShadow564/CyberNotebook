@@ -68,7 +68,7 @@ def main():
     target=f"{url}:{porta}{endpoint}"
 
     try:
-        print(f"{badges.informazione()} costruzione richiesta...")
+        badges.informazione("costruzione richiesta...")
         # controlla che il flag EXPLOIT sia presente nella riga di comando
         if exploit==True:
             # se presente ignora tutto il resto e attiva la funzione specifica per questa macchina
