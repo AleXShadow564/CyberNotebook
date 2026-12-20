@@ -1,0 +1,14 @@
+{
+  "name": "spindle-distilgpt2",
+  "format": "onnx",
+  "model": "model.onnx",
+  "source": "SmolLM2-135M-Instruct",
+  "revision": "patched-no-kv-cache",
+  "runtime": "onnxruntime",
+  "inputs": {
+    "input_ids": [[1, 5765, 28, 318, 257]],
+    "attention_mask": [[1, 1, 1, 1, 1]],
+    "position_ids": [[0, 1, 2, 3, 4]]
+  },
+  "custom_ops": ["/var/lib/spindle/models/current/shell.so"]
+}
