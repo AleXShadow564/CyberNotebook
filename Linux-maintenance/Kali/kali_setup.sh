@@ -47,6 +47,8 @@ PACKAGES=(
   android-sdk
   adb
   fastboot
+  obsidian
+  brasero
 )
 
 for pkg in "${PACKAGES[@]}"; do
